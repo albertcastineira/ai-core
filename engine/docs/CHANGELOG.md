@@ -2,6 +2,10 @@
 
 ## 1.0
 
+- Group independent questions in the [available client dialog or chat](../core/skills/session-capabilities/SKILL.md#user-interaction) and reuse answers across handoffs.
+
+- Route repeated tasks or phases through a [project orchestrator index](WORKFLOWS.md#orchestrator-index) with explicit ownership and cycle checks.
+
 - Add session controls for response size, scope, retries and approved preferences plus [behavior trace checks](../evals/README.md#behavior-traces).
 
 - Skip routine announcements and limit opening summaries to intended changes.

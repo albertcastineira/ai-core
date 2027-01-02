@@ -21,6 +21,6 @@
 
 - [Client connection](features/client-connection.md) to connect or disconnect a local profile.
 - [Task routing](features/task-routing.md) to understand how instructions are selected, or use [task continuity and workflow diagnosis](features/task-routing.md#task-continuity-and-workflow-diagnosis) to save or resume a task and inspect its decisions.
-- [Project workflows](WORKFLOWS.md) for a copyable template and examples assigning agents and skills to project phases.
+- [Project workflows](WORKFLOWS.md) for an orchestrator index, handoff examples and direct phase assignments.
 - [Project documentation](features/project-documentation.md) to understand project initialization and feature records.
 - [Application migration](features/application-migration.md) to plan stack upgrades, incremental replacements, and parity checks.

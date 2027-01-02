@@ -142,6 +142,7 @@ The [handoff fidelity check](../../core/skills/lexical-grounding/SKILL.md#execut
 
 ## User meta-orchestrators
 
+- For a project [orchestrator index](../WORKFLOWS.md#orchestrator-index), follow its ownership, cycle and return rules.
 - Detect role: orchestrator in the header. After selecting a legacy resource, honor orchestrator: true or instructions that own multi-agent routing.
 - Pass through until the workflow finishes. Inject no steps or agents mid-flow. Allow explicit core calls at any time.
 - Apply `gap_filling: trailing` by default. After the workflow finishes, apply [automatic gap-filling](#automatic-gap-filling). With `gap_filling: none`, skip the optional trailing pass. Explicit core calls and required checks still apply.

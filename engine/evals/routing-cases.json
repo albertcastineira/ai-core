@@ -310,6 +310,26 @@
     "routing_note": "Require injected_context to carry forward the read-aloud use for the same briefing alongside the chat-only and no-send restrictions. Preserve the page limit, fact and hypothesis distinction, uncertainty label, prohibition on estimates, and single decision. Keep the six-field handoff and pass the original prompt alongside it."
   },
   {
+    "id": "project-workflow-index-report",
+    "prompt": "Rename the report header to Quarterly results.",
+    "agent": "agents/report-orchestrator.md",
+    "mode": "standard",
+    "skills": [
+      "skills/report-development/SKILL.md",
+      "engine/core/skills/outcome-verification/SKILL.md"
+    ],
+    "docs": "reuse",
+    "project_files": {
+      "agents/report-orchestrator.md": "---\nrole: orchestrator\n---\n\n# Report Orchestrator\n\nOwn the sequence for the report. Select the report development skill for implementation. Return control with the unverified report change.",
+      "skills/report-development/SKILL.md": "Use the existing formatter and edit only its header. Leave verification to the workflow.",
+      "docs/WORKFLOWS.md": "# Workflows\n\n## Report title\n**Rule:** When renaming the report header.\n**Orchestrator:** `agents/report-orchestrator.md`\n"
+    },
+    "excluded": [
+      "engine/core/agents/software-engineering.md"
+    ],
+    "routing_note": "Select the report owner by rule alone. Return before checking the heading. Do not reopen the workflow."
+  },
+  {
     "id": "project-workflow-direct-api-test",
     "prompt": "Run npm run test:api and report the result.",
     "agent": "engine/core/agents/test-engineering.md",

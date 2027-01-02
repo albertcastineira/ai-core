@@ -10,7 +10,7 @@ The [application migration record](../core/skills/application-migration/referenc
 
 The [task handoff](../core/skills/session-capabilities/references/workflow-continuity.md#save-a-task) defines the local Markdown record used to resume a task in another session.
 
-The optional [project workflow catalog](WORKFLOWS.md) uses `docs/WORKFLOWS.md` in the active project and assigns resources using paths relative to the AI-CORE checkout.
+The optional [project workflow catalog](WORKFLOWS.md) uses `docs/WORKFLOWS.md` in the active project and supports a single [Orchestrator assignment](WORKFLOWS.md#orchestrator-index) or direct Agents and Skills per rule, using paths relative to the AI-CORE checkout.
 
 ## Lexicons
 

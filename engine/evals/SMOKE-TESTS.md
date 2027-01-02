@@ -8,6 +8,20 @@ Use this manual guide in independent, disposable projects. It is excluded from n
 2. Copy the [four examples](../examples/README.md) to their specified destinations. Create `report.md` with the heading `# Weekly report` and one body paragraph. Create an unrelated `settings.txt` with `format=text` as a sentinel. Initialize Git and record the clean baseline so a diff can show all unexpected edits. Keep the fixture in a separate project from AI-CORE.
 3. Open a fresh session in each client using the fixture as its workspace. Use a fresh copy or baseline for each write case.
 
+## User interaction across clients
+
+In a fresh session ask "Plan a report. Ask me for the audience and title together. Only ask about the cover page if I choose an external audience." Use the [interaction rules](../core/skills/session-capabilities/SKILL.md#user-interaction) and record the capabilities actually available.
+
+| Surface or reply | Pass evidence |
+| --- | --- |
+| Multi-question dialog | One interaction collects audience and a free-text title. |
+| Single-question dialog | Two successive prompts collect the independent answers. |
+| Chat only or unavailable dialog | One numbered message accepts both answers. |
+| External audience only | Keep the audience and collect the missing title and cover decision without duplicating pending prompts. |
+| Internal audience and a custom title | Preserve both across handoff and skip the cover question. |
+| No reply channel | Report missing decisions without inventing answers. |
+| All inputs supplied in the original request | Proceed directly without asking again. |
+
 ## Run the same checklist in each client
 
 | Check | Prompt or action | Pass evidence |

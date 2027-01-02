@@ -26,6 +26,15 @@ The active session context, required capabilities, and available tools and permi
 3. Before execution, check only the capabilities the task needs, such as file writes, shell, browser, test runner, network, or connectors. Use the narrowest available tool for each step. If a capability is unavailable, choose an equivalent permitted tool or verify what is possible and report the gap. Ask only when the missing access or workspace selection blocks progress.
 4. Reuse this assessment within the session. Recheck when the client, workspace, or permissions change. Use [Context Budget](references/context-budget.md) when repeated reads, tool output, or a handoff threatens the context budget. Keep host and account details out of project files and include relevant limitations in the result.
 
+### User interaction
+
+1. Resolve known choices from the conversation, project rules and previous handoffs. Use [requirements and design direction](../requirements-and-design-direction/SKILL.md) for material uncertainty. The coordinating assistant collects open questions across agents and skills. Pass confirmed answers and pending questions with the task so only one participant asks.
+2. Respect explicit user preferences and mandatory [permission rules](../permission-rules/SKILL.md). Keep required approvals separate and use their prescribed channel and wording. Never treat a default, dismissal or timeout as consent.
+3. Choose by capabilities exposed in this session, regardless of provider. Prefer a native question dialog when it can capture the needed answers. Group independent questions in one interaction within host limits. For single-question clients, ask them in sequence. Defer dependent questions until their prerequisites are answered and drop any that no longer apply.
+4. Ask concise questions in the user's language. For meaningful alternatives, offer distinct choices and put an evidence-backed recommendation first with a short reason. Allow a custom answer wherever the decision is open. Use built-in free text when available. If fixed choices would exclude valid replies, use a text prompt or chat.
+5. Without a suitable dialog, ask the same questions in one numbered chat message. If a dialog fails before delivery, fall back to chat. For uncertain delivery, check pending state before retrying. With no reply channel, report the unresolved decisions in the available output and leave dependent work pending.
+6. Continue independent authorized work while waiting. Apply partial replies immediately, keep unanswered items pending and ask only for missing decisions. Recheck capabilities when the interaction surface changes.
+
 ### Tool choice and evidence
 
 Before relying on a capability, verify the one fact that could invalidate the plan. Use [tool selection and recovery](references/context-budget.md#tool-selection-and-recovery) for deferred discovery, recoverable failures, and operations with uncertain results.
